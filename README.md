@@ -22,3 +22,9 @@ make
 ./Application testcases/<test_name>.conf
 cat dbg.log
 ```
+### Run inside linux terminal
+```bash
+git clone https://github.com/srikant-panda/Cloude-computing-part1-gossip2.git
+cd Cloude-computing-part1-gossip2.git
+python3 submit.py
+```
